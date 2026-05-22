@@ -1,0 +1,55 @@
+{
+  "type": "component",
+  "metadata": {
+    "svelteMajor": 5
+  },
+  "schema": {
+    "name": "bb-vdc-component-ButtonWithIcon",
+    "friendlyName": "Button with Icon",
+    "description": "Button with icon inside",
+    "icon": "Text",
+    "settings": [
+      {
+        "type": "text",
+        "key": "title",
+        "label": "Title",
+        "defaultValue": "Ajouter"
+      },
+      {
+        "type": "phosphorIcon",
+        "key": "icon",
+        "label": "Icon",
+        "defaultValue": "plus"
+      },
+      {
+        "type": "color",
+        "key": "color_icon",
+        "label": "Color",
+        "defaultValue": "var(--spectrum-global-color-static-white)"
+      },
+      {
+        "type": "number",
+        "key": "size",
+        "label": "Size",
+        "defaultValue": 20
+      },
+      {
+        "type": "color",
+        "key": "color_background",
+        "label": "Background",
+        "defaultValue": "var(--primaryColor)"
+      },
+      {
+        "type": "color",
+        "key": "color_hover",
+        "label": "Hover",
+        "defaultValue": "var(--primaryColorHover)"
+      },
+      {
+        "type": "event",
+        "key": "on_click",
+        "label": "On click"
+      }
+    ]
+  }
+}
